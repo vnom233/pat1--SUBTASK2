@@ -32,7 +32,7 @@ int main()
         cout<< "You may start frying the Magwinyas :"<<endl;
     }
     else{
-        cout<< "Oil is not ready for frying"<<endl;
+        cout<< "Oil is not ready for frying : "<<endl;
 
 
 
@@ -40,7 +40,7 @@ int main()
 
 
 
-        cout<< "\n---------------------------------"<<endl;
+        cout<< "\n-------------------------------------"<<endl;
     }
 
 
