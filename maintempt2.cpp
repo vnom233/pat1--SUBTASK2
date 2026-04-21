@@ -24,7 +24,7 @@ int main()
         cout<< "Increase the fryer heat before the third reading :"<<endl;
     }
 
-
+    //to  allow a user to input a third temperature reading 
     cout<< "enter the third temperature reading :"<<endl;
     cin>>temperature3;
 
