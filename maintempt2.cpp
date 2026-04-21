@@ -3,7 +3,7 @@
 using namespace std;
 
 int main()
-{
+{   //initializing varibles for all temperatures.
     int temperature1, temperature2, temperature3;
     int diff;
 
