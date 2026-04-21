@@ -15,7 +15,7 @@ int main()
      //to calculate the diiference for temperature 1 and 2
     diff = temperature1 - temperature2;//to get the differe betyween thew second and first6 temperature reading bhy means of calculations
 
-//using if conditional statements to output the state of temperature
+    //using if conditional statements to output the state of temperature
     if (diff < 50){
         cout<< "Reduce the fryer heat before taking the third reading :"<<endl;
     }
