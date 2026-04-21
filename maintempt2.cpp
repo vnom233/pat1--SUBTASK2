@@ -5,7 +5,7 @@ using namespace std;
 int main()
 {   //initializing varibles for all temperatures.
     int temperature1, temperature2, temperature3;
-    int diff;
+    int difference;
 
     cout<< "enter the first temperature reading :"<<endl;//to allow input of the first temperature reading
     cin>>temperature1;//to recall first tempreture reading
@@ -13,14 +13,14 @@ int main()
     cout<< "enter the second temperature reading :"<<endl;//to allow input of the second temperature
     cin>>temperature2;//to recal the second temperature reading
      //to calculate the diiference for temperature 1 and 2
-    diff = temperature1 - temperature2;//to get the differe betyween thew second and first6 temperature reading bhy means of calculations
+    difference = temperature1 - temperature2;//to get the differe betyween thew second and first6 temperature reading bhy means of calculations
 
     //using if conditional statements to output the state of temperature
-    if (diff < 50){
+    if (difference < 50){
         cout<< "Reduce the fryer heat before taking the third reading :"<<endl;
     }
 
-    else if (diff > 10){
+    else if (difference > 10){
         cout<< "Increase the fryer heat before the third reading :"<<endl;
     }
 
